@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "receipt_extraction_agent": {
+      "agent_id": "699961fadeebc613f15864fc",
+      "name": "Receipt Extraction Agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro"
+    },
+    "spending_insights_agent": {
+      "agent_id": "699961fa0fc64800c899baed",
+      "name": "Spending Insights Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

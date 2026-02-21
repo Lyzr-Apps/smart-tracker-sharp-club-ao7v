@@ -1,0 +1,22 @@
+{
+  "agent_name": "Receipt Extraction Agent",
+  "agent_id": "699961fadeebc613f15864fc",
+  "description": "Analyzes uploaded receipt images to extract expense amount, date, vendor name, and suggests an appropriate spending category",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "amount": "number",
+    "date": "string",
+    "vendor": "string",
+    "category": "string",
+    "description": "string"
+  },
+  "example_response": {
+    "amount": 0,
+    "date": "Transaction date in YYYY-MM-DD format",
+    "vendor": "Name of the store or vendor",
+    "category": "Suggested spending category",
+    "description": "Brief description of the purchase"
+  }
+}

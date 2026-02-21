@@ -1,0 +1,58 @@
+{
+  "agent_name": "Spending Insights Agent",
+  "agent_id": "699961fa0fc64800c899baed",
+  "description": "Analyzes household expense data to generate natural-language spending summaries, category trends, budget utilization, and actionable savings recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "total_spent": "number",
+    "category_breakdown": [
+      {
+        "category": "string",
+        "amount": "number",
+        "percentage": "number",
+        "trend": "string"
+      }
+    ],
+    "budget_alerts": [
+      {
+        "category": "string",
+        "spent": "number",
+        "limit": "number",
+        "percentage_used": "number",
+        "status": "string"
+      }
+    ],
+    "savings_tips": [
+      "string"
+    ],
+    "month_over_month": "string"
+  },
+  "example_response": {
+    "summary": "Narrative overview of spending patterns",
+    "total_spent": 0,
+    "category_breakdown": [
+      {
+        "category": "sample string",
+        "amount": 0,
+        "percentage": 0,
+        "trend": "sample string"
+      }
+    ],
+    "budget_alerts": [
+      {
+        "category": "sample string",
+        "spent": 0,
+        "limit": 0,
+        "percentage_used": 0,
+        "status": "sample string"
+      }
+    ],
+    "savings_tips": [
+      "sample string"
+    ],
+    "month_over_month": "Brief comparison with previous period"
+  }
+}

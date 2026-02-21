@@ -1,0 +1,13 @@
+{
+  "agent_name": "Receipt Extraction Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "amount": { "type": "number", "description": "Total amount on the receipt" },
+    "date": { "type": "string", "description": "Transaction date in YYYY-MM-DD format" },
+    "vendor": { "type": "string", "description": "Name of the store or vendor" },
+    "category": { "type": "string", "description": "Suggested spending category", "enum": ["Groceries", "Dining", "Utilities", "Transportation", "Entertainment", "Healthcare", "Shopping", "Other"] },
+    "description": { "type": "string", "description": "Brief description of the purchase" }
+  }
+}

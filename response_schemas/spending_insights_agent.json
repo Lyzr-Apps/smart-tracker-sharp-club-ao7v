@@ -1,0 +1,14 @@
+{
+  "agent_name": "Spending Insights Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "summary": { "type": "string", "description": "Narrative overview of spending patterns" },
+    "total_spent": { "type": "number", "description": "Total amount spent" },
+    "category_breakdown": { "type": "array", "description": "Category-wise spending breakdown with trends" },
+    "budget_alerts": { "type": "array", "description": "Categories approaching or exceeding budgets" },
+    "savings_tips": { "type": "array", "description": "Actionable savings recommendations" },
+    "month_over_month": { "type": "string", "description": "Comparison with previous period" }
+  }
+}
